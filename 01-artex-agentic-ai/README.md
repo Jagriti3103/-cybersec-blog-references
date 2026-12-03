@@ -1,6 +1,6 @@
 # ARTEX: Official Advisories, Threat Intel & Defensive References
 
-Companion reference hub for my Medium article: **[ARTEX Just Changed the Cybersecurity Industry](YOUR_MEDIUM_LINK_HERE)**.
+Companion reference hub for my Medium article: **[ARTEX Just Changed the Cybersecurity Industry]([https://medium.com/@jagriti0815/artex-just-changed-the-cybersecurity-industry-184d47c8da06](https://medium.com/@jagriti0815/artex-just-changed-the-cybersecurity-industry-184d47c8da06))**.
 
 All official government advisories, vendor deep dives, and defensive GitHub repositories mentioned in the blog are collated here in one place.
 
